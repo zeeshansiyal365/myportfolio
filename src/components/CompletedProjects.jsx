@@ -5,6 +5,7 @@ import { RiGlobalLine } from "react-icons/ri";
 import { FaGithub } from "react-icons/fa";
 import saylaniProject from "../assets/saylani-welfare-trust.png"
 import CoreBiz from "../assets/corebiz-project.png"
+import blogapp from "../assets/blogapp.png"
 import { useRef } from "react";
 import emailjs from "@emailjs/browser";
 import {
@@ -45,23 +46,19 @@ const CompletedProjects = () => {
 <div >
   <div data-aos="fade-up" className='grid mx-3 my-5 shadow-2xl rounded-2xl  grid-cols-1 shadow-4xl md:grid-cols-2'>
 <div>
-<img src={AuthImg} className='mt-10 ' alt="bookProject" />
+<img src={blogapp} className='mt-10 ' alt="bookProject" />
 </div>
 
 <div>
   <div className="max-w-4xl mx-auto p-6">
     {/* Project Title */}
     <h2 className="text-3xl font-bold text-gray-900 mb-3">
-      Authentication System
+      Blog Web Application
     </h2>
 
     {/* 2-Line Summary */}
     <p className="text-gray-600 leading-relaxed mb-6">
-      A full-stack authentication system built with React.js, Node.js,
-      Express.js, and MongoDB, featuring user signup, login, email OTP
-      verification, and password reset functionality. It uses JWT
-      authentication, HTTP-only cookies, and bcrypt password hashing
-      for secure user authentication.
+      A full-stack blog web application built using the MERN stack, allowing users to register, log in, create, edit and delete blog posts. It includes secure authentication, user profile management, image uploads using Cloudinary, and MongoDB integration for managing application data.
     </p>
 
     {/* Features */}
@@ -71,77 +68,82 @@ const CompletedProjects = () => {
 
     <div className="space-y-3">
       <p>
-        <strong>User Signup & Login:</strong> Allows users to create an
-        account and securely log in.
-      </p>
+  <strong>User Signup & Login:</strong> Allows users to create an
+  account and securely log in.
+</p>
 
-      <p>
-        <strong>Email OTP Verification:</strong> Verifies user email
-        addresses using one-time passwords.
-      </p>
+<p>
+  <strong>Create Blog Posts:</strong> Allows authenticated users to
+  create and publish their own blog posts.
+</p>
 
-      <p>
-        <strong>Forgot & Reset Password:</strong> Allows users to reset
-        forgotten passwords through OTP verification.
-      </p>
+<p>
+  <strong>Edit & Delete Posts:</strong> Allows users to update or
+  delete their own blog posts.
+</p>
 
-      <p>
-        <strong>JWT Authentication:</strong> Uses JSON Web Tokens to
-        authenticate users.
-      </p>
+<p>
+  <strong>JWT Authentication:</strong> Uses JSON Web Tokens to
+  authenticate users securely.
+</p>
 
-      <p>
-        <strong>HTTP-Only Cookies:</strong> Uses HTTP-only cookies for
-        authentication token handling.
-      </p>
+<p>
+  <strong>HTTP-Only Cookies:</strong> Uses HTTP-only cookies for
+  secure authentication token handling.
+</p>
 
-      <p>
-        <strong>Password Hashing:</strong> Uses bcrypt to hash passwords
-        before storing them in the database.
-      </p>
+<p>
+  <strong>User Profile Management:</strong> Allows users to manage
+  their profile information.
+</p>
 
-      <p>
-        <strong>REST API Integration:</strong> Connects the React frontend
-        with the Express.js backend through API requests.
-      </p>
+<p>
+  <strong>Image Upload:</strong> Integrates Cloudinary to upload
+  and store blog post images.
+</p>
 
-      <p>
-        <strong>MongoDB Database:</strong> Stores user information using
-        MongoDB and Mongoose.
-      </p>
+<p>
+  <strong>REST API Integration:</strong> Connects the React frontend
+  with the Express.js backend through API requests.
+</p>
 
-      <p>
-        <strong>React.js:</strong> Built using reusable React components
-        and hooks.
-      </p>
+<p>
+  <strong>MongoDB Database:</strong> Stores user information,
+  blog posts, and application data using MongoDB and Mongoose.
+</p>
 
-      <p>
-        <strong>Node.js & Express.js:</strong> Handles backend logic,
-        authentication, and API endpoints.
-      </p>
+<p>
+  <strong>React.js:</strong> Built using reusable React components
+  and hooks.
+</p>
 
-      {/* Links */}
-      <div className="flex gap-6 pt-4">
-        <a
-          href="https://authentication-1-pzt1.onrender.com"
-          className="flex items-center gap-2 text-blue-600 hover:text-blue-800 font-medium"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <RiGlobalLine className="text-xl" />
-          Live Link
-        </a>
+<p>
+  <strong>Node.js & Express.js:</strong> Handles backend logic,
+  authentication, and REST API endpoints.
+</p>
 
-        <a
-          href="https://github.com/zeeshansiyal365/Authentication"
-          className="flex items-center gap-2 text-gray-700 hover:text-gray-900 font-medium"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <FaGithub className="text-xl" />
-          Code Link
-        </a>
-      </div>
+{/* Links */}
+<div className="flex gap-6 pt-4">
+  <a
+    href="https://blogapp-ab83.onrender.com/"
+    className="flex items-center gap-2 text-blue-600 hover:text-blue-800 font-medium"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    <RiGlobalLine className="text-xl" />
+    Live Link
+  </a>
+
+  <a
+    href="https://github.com/zeeshansiyal365/blogApp"
+    className="flex items-center gap-2 text-gray-700 hover:text-gray-900 font-medium"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    <FaGithub className="text-xl" />
+    Code Link
+  </a>
+</div>
     </div>
   </div>
 </div>
