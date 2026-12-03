@@ -496,7 +496,7 @@ const CompletedProjects = () => {
 
     <div className="flex items-center gap-3 text-gray-700">
       <FaMapMarkerAlt className="text-black text-xl" />
-      <span>Hyderabad, Pakistan</span>
+      <span>Karachi, Pakistan</span>
     </div>
 
     <div className="flex items-center gap-3 text-gray-700">
